@@ -1,0 +1,2 @@
+on join:
+    send "&aWelcome to the server, &e%player%! &aEnjoy your stay!" to player
